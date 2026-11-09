@@ -1,0 +1,33 @@
+/* Universal Selector */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: #0b1120;
+  color: #f1f5f9;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+/* Selector targeting all <h1> headings */
+h1 {
+  color: #04AA6D;       /* Property: Value */
+  font-size: 32px;
+  text-align: center;
+  letter-spacing: -0.5px;
+}
+
+p {
+  color: #94a3b8;
+  font-size: 18px;
+  text-align: center;
+}
+
